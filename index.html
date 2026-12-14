@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="OpenShorts — Free AI Clip Maker & Clipping Tool, Open Source." />
+  <title>OpenShorts: Free AI Clip Maker &amp; Clipping Tool, Open Source</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #141a2a;
+      --accent: #6c5ce7;
+      --accent-2: #00cec9;
+      --text: #eef1f8;
+      --muted: #9aa3b8;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(1200px 600px at 70% -10%, rgba(108, 92, 231, 0.35), transparent),
+                  var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.25rem 2rem;
+    }
+    .logo {
+      font-weight: 800;
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+    }
+    .logo span { color: var(--accent-2); }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: var(--text); }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 3rem 1.5rem;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 1rem;
+    }
+    h1 .gradient {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    p.tagline {
+      color: var(--muted);
+      font-size: 1.15rem;
+      margin-bottom: 2rem;
+      max-width: 60ch;
+    }
+    .actions { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+    .btn {
+      display: inline-block;
+      padding: 0.85rem 1.6rem;
+      border-radius: 999px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn-primary {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      color: #fff;
+      box-shadow: 0 8px 24px rgba(108, 92, 231, 0.35);
+    }
+    .btn-secondary {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 3rem;
+      width: 100%;
+    }
+    .feature {
+      background: var(--card);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 16px;
+      padding: 1.25rem;
+      text-align: left;
+    }
+    .feature h3 { font-size: 1rem; margin-bottom: 0.4rem; }
+    .feature p { color: var(--muted); font-size: 0.9rem; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Open<span>Shorts</span>.app</div>
+    <nav>
+      <a href="https://github.com/openshorts-app/openshorts">GitHub</a>
+      <a href="./README.md">Docs</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Turn long videos into <span class="gradient">viral shorts</span> — with AI</h1>
+    <p class="tagline">
+      OpenShorts is a free, open-source AI clip maker that finds the best moments in your
+      videos, reframes them for vertical platforms, and adds animated captions automatically.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://www.openshorts.app">Try it live</a>
+      <a class="btn btn-secondary" href="https://github.com/openshorts-app/openshorts">View on GitHub</a>
+    </div>
+
+    <section class="features">
+      <div class="feature">
+        <h3>🎬 Smart clipping</h3>
+        <p>AI transcription + hook detection picks the most engaging segments for you.</p>
+      </div>
+      <div class="feature">
+        <h3>📱 Auto reframe</h3>
+        <p>Speaker-tracking crops convert 16:9 footage into crisp 9:16 vertical clips.</p>
+      </div>
+      <div class="feature">
+        <h3>💬 Animated subtitles</h3>
+        <p>Karaoke-style captions burned in with customizable styles and fonts.</p>
+      </div>
+      <div class="feature">
+        <h3>🆓 Open source</h3>
+        <p>Self-host it with Docker, or use the hosted app. MIT-friendly and free.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    OpenShorts — Free AI Clip Maker &amp; Clipping Tool · Open Source
+  </footer>
+</body>
+</html>
